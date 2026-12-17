@@ -2,9 +2,6 @@ Installer python 3.xx
 Exécuter
     pip install -r requirements.txt
 
-Dézipper le contenu dans un dossier 
-	C:\Formation\PyFlightApi
-
 Exécuter dans le dossier C:\Formation\PyFlightApi
     python flight_rest.py
 
